@@ -1,0 +1,1 @@
+In case of throubles using the app, please open a new issue in GitHub using [this link](https://github.com/SteRiccio/my-arena-mobile/issues/new).
